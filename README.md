@@ -142,3 +142,6 @@ to the output JSONL.
 
 ## Contanct
 - Shengjing Liu: 18105891723@163.com
+
+## Arixiv
+https://arxiv.org/abs/2610.25908
